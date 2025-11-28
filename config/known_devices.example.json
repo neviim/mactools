@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-11-27T20:00:00Z",
+  "devices": [
+    {
+      "mac_address": "AA:BB:CC:DD:EE:FF",
+      "description": "Laptop Principal - Dell XPS",
+      "owner": "Admin",
+      "device_type": "laptop",
+      "registered_at": "2025-01-15T10:30:00Z",
+      "trusted": true,
+      "notes": "Dispositivo de trabalho principal"
+    },
+    {
+      "mac_address": "11:22:33:44:55:66",
+      "description": "Smartphone Android - Samsung",
+      "owner": "João",
+      "device_type": "mobile",
+      "registered_at": "2025-01-16T14:20:00Z",
+      "trusted": true,
+      "notes": ""
+    },
+    {
+      "mac_address": "AA:11:BB:22:CC:33",
+      "description": "Router Principal",
+      "owner": "Infraestrutura",
+      "device_type": "network",
+      "registered_at": "2025-01-10T08:00:00Z",
+      "trusted": true,
+      "notes": "Gateway da rede"
+    },
+    {
+      "mac_address": "FF:EE:DD:CC:BB:AA",
+      "description": "Impressora HP",
+      "owner": "Escritório",
+      "device_type": "printer",
+      "registered_at": "2025-01-12T09:15:00Z",
+      "trusted": true,
+      "notes": "Impressora compartilhada"
+    },
+    {
+      "mac_address": "12:34:56:78:9A:BC",
+      "description": "Smart TV Sala",
+      "owner": "Casa",
+      "device_type": "iot",
+      "registered_at": "2025-02-01T19:30:00Z",
+      "trusted": true,
+      "notes": "TV Samsung"
+    }
+  ]
+}

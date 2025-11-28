@@ -1,0 +1,93 @@
+# Arquivo de configuração do MAC Monitor
+# Copie este arquivo para config.toml e ajuste conforme necessário
+
+[network]
+# Interface de rede para monitorar (deixe vazio para detectar automaticamente)
+interface = ""
+
+# Intervalo entre scans em segundos
+scan_interval = 60
+
+# Timeout para cada scan em segundos
+scan_timeout = 5
+
+# Número de tentativas para cada host
+retry_count = 2
+
+[alerts]
+# Habilitar sistema de alertas
+enabled = true
+
+# Métodos de alerta a serem usados
+# Opções: "console", "desktop", "log", "email", "webhook"
+methods = ["console", "log"]
+
+[alerts.console]
+enabled = true
+# Usar cores no output
+color = true
+# Mostrar timestamp
+show_timestamp = true
+
+[alerts.desktop]
+enabled = false
+# Timeout da notificação em segundos (0 = não expira)
+timeout = 10
+
+[alerts.log]
+enabled = true
+# Caminho do arquivo de log
+file = "./logs/alerts.log"
+# Rotação de logs (tamanho máximo em MB)
+max_size_mb = 10
+# Número de arquivos de backup
+max_backups = 5
+
+[alerts.email]
+enabled = false
+smtp_server = "smtp.gmail.com"
+smtp_port = 587
+from = "alert@example.com"
+to = ["admin@example.com"]
+# Credenciais (melhor usar variáveis de ambiente)
+# username = "user"
+# password = "pass"
+
+[alerts.webhook]
+enabled = false
+url = "https://hooks.example.com/alert"
+# Headers personalizados (opcional)
+# headers = { "Authorization" = "Bearer token123" }
+
+[storage]
+# Arquivo com lista de dispositivos conhecidos
+known_devices_file = "./config/known_devices.json"
+
+# Banco de dados de histórico (SQLite)
+history_file = "./data/history.db"
+
+# Manter histórico por quantos dias
+history_retention_days = 30
+
+[monitoring]
+# Detectar quando dispositivo sai da rede
+detect_offline = true
+
+# Alertar quando dispositivo conhecido fica offline
+alert_on_offline = false
+
+# Alertar quando dispositivo conhecido volta online
+alert_on_online = false
+
+# Apenas alertar sobre dispositivos desconhecidos
+unknown_only = true
+
+[vendor_lookup]
+# Habilitar lookup de fabricante via OUI
+enabled = true
+
+# Usar cache local
+use_cache = true
+
+# Atualizar cache a cada X dias
+cache_update_days = 7

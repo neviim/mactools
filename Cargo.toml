@@ -1,0 +1,52 @@
+[package]
+name = "macmonitor"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "Ferramenta de monitoramento de MAC addresses na rede local"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/yourusername/macmonitor"
+keywords = ["network", "monitoring", "security", "mac-address"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+# Network scanning
+pnet = "0.35"              # Manipulação de pacotes de rede
+ipnetwork = "0.20"         # Trabalhar com redes IP
+regex = "1.10"             # Regex para parsing
+
+# CLI
+clap = { version = "4.5", features = ["derive"] }  # Parsing de argumentos
+colored = "2.1"            # Output colorido no terminal
+
+# Serialização
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+# Async/Runtime
+tokio = { version = "1.35", features = ["full"] }
+async-trait = "0.1"
+
+# Datas
+chrono = { version = "0.4", features = ["serde"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Notificações (opcional - comentado por padrão)
+# notify-rust = "4.10"
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+[dev-dependencies]
+tokio-test = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,30 @@
+# Rust
+/target
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+/config/*.json
+/logs/
+/data/
+*.log
+plan/
+
+# Mas manter exemplos
+!config/*.example.json
+
+# Ignore build artifacts
+auditoria_*
